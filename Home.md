@@ -22,3 +22,7 @@ and run following commands
 To run on browser 
 
 ``php artisan serve `` 
+
+
+To Login as a Teacher ( username: teacher@mail.com  password: 123456
+To Login as a Student ( username: student@mail.com  password: 123456
